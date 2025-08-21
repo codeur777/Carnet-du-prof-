@@ -1,0 +1,46 @@
+name: carnet_du_prof
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  http: ^1.4.0
+  sqflite: ^2.3.2
+  path: ^1.8.3
+  animated_text_kit: ^4.2.2
+  marquee: ^2.2.3
+  cupertino_icons: ^1.0.8
+  intl: ^0.18.1
+  file_picker: ^10.2.0
+  font_awesome_flutter: ^10.7.0
+
+  csv: ^5.0.2
+  path_provider: ^2.1.2
+  flutter_local_notifications: ^19.1.0
+  timezone: ^0.10.1
+  permission_handler: ^11.0.0
+  pdf: ^3.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+flutter_icons:  # ✅ configuration placée ici, en dehors de dev_dependencies
+  android: true
+  ios: true
+  image_path: "assets/images/man.png"  # ✅ ton image d'icône personnalisée
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/font/
